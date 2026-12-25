@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Woolard Attman Construction | Design concept</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#121a22;--slate:#1c2833;--sand:#f3f0ea;--orange:#d4601f;--orange-d:#b44e14;--soft:#55636f;--line:#e0dbd1}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font:400 16.5px/1.65 'IBM Plex Sans',sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3{font-family:Archivo,sans-serif;line-height:1.1;letter-spacing:-.01em}
+h2{font-size:clamp(1.8rem,3.6vw,2.5rem);font-weight:800;margin-bottom:12px}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+.ribbon{background:#f7d774;color:#241c05;text-align:center;font-size:.83rem;font-weight:600;padding:8px 16px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:74px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:800 1.12rem Archivo,sans-serif;line-height:1.15}
+.mark{width:42px;height:42px;background:var(--ink);color:#fff;display:grid;place-items:center;font:800 .95rem Archivo,sans-serif;border-bottom:5px solid var(--orange)}
+.logo small{display:block;font:500 .68rem 'IBM Plex Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+nav{display:flex;gap:28px;font-weight:500}
+nav a{text-decoration:none}
+nav a:hover{color:var(--orange)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;border-radius:3px;text-decoration:none;font:600 .98rem 'IBM Plex Sans',sans-serif;border:2px solid transparent}
+.btn-or{background:var(--orange);color:#fff}
+.btn-or:hover{background:var(--orange-d)}
+.btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+.btn-ghost:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+.hero{position:relative;min-height:620px;display:flex;align-items:flex-end;color:#fff;background:var(--ink)}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,16,22,.88) 0%,rgba(10,16,22,.6) 45%,rgba(10,16,22,.15) 80%)}
+.hero .wrap{position:relative;z-index:1;width:100%;padding-top:90px;padding-bottom:70px}
+.eyebrow{font-weight:600;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem;color:#ffb185;margin-bottom:14px}
+h1{font-size:clamp(2.5rem,6vw,4.3rem);font-weight:800;max-width:13ch;margin-bottom:18px}
+.hero p.lead{font-size:1.15rem;max-width:48ch;color:#dbe2e8;margin-bottom:28px}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.facts{background:var(--orange);color:#fff}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:26px;padding-bottom:26px}
+.facts b{display:block;font:800 2.2rem Archivo,sans-serif;line-height:1.1}
+.facts span{font-weight:500}
+section.pad{padding:84px 0}
+.intro{color:var(--soft);max-width:62ch;margin-bottom:36px}
+.sectors{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.sectors div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:26px 24px;font:600 1.2rem Archivo,sans-serif}
+.sectors div::before{content:"";display:block;width:28px;height:4px;background:var(--orange);margin-bottom:14px}
+.work{background:var(--sand)}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.gallery figure{position:relative;overflow:hidden;background:var(--slate)}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery figcaption{position:absolute;left:0;bottom:0;background:var(--ink);color:#fff;padding:8px 14px;font-size:.9rem;font-weight:500}
+.how{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.how div{border-top:4px solid var(--ink);padding-top:18px}
+.how h3{font-size:1.15rem;margin-bottom:8px}
+.how p{color:var(--soft);font-size:.97rem}
+.now{background:var(--slate);color:#fff}
+.now .intro{color:#b9c6d0}
+.now ul{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.now li{border:1px solid rgba(255,255,255,.18);padding:16px 18px}
+.now li b{display:block;font:600 1.05rem Archivo,sans-serif}
+.now li span{color:#ffb185;font-size:.9rem}
+.team{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-bottom:40px}
+.person{border:1px solid var(--line);padding:22px}
+.person h3{font-size:1.1rem}
+.person p{color:var(--soft);font-size:.9rem;margin-bottom:10px;min-height:3em}
+.person a{color:var(--orange-d);font-weight:600;font-size:.9rem;word-break:break-all}
+.office{display:flex;flex-wrap:wrap;gap:20px 44px;align-items:center;background:var(--sand);padding:28px}
+.office .btn{margin-left:auto}
+footer{background:var(--ink);color:#98a7b3;font-size:.9rem;padding:28px 0}
+.callbar{display:none}
+@media(max-width:940px){.sectors,.gallery,.how,.now ul,.team{grid-template-columns:repeat(2,1fr)}nav{display:none}.office .btn{margin-left:0}}
+@media(max-width:620px){
+  .gallery,.how,.team,.facts .wrap{grid-template-columns:1fr}
+  .hero{min-height:560px}
+  .hero::after{background:linear-gradient(180deg,rgba(10,16,22,.45),rgba(10,16,22,.92) 70%)}
+  section.pad{padding:58px 0}
+  .bar .btn{display:none}
+  footer{padding-bottom:100px}
+  .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;padding:13px 10px;background:#fff;border-top:1px solid var(--line)}
+  .callbar .btn{width:100%;padding:12px 6px;white-space:nowrap}
+}
+</style>
+</head>
+<body>
+<div class="ribbon">Design concept for Woolard Attman Construction by Dylan Roe, <a href="tel:+14042451926">(404) 245-1926</a>. Not their official website.</div>
+
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><span class="mark">WA</span><span>Woolard Attman<small>Construction</small></span></a>
+    <nav><a href="#work">Our work</a><a href="#how">How we work</a><a href="#now">Current projects</a><a href="#contact">Contact</a></nav>
+    <a class="btn btn-or" href="tel:+17705148478">770-514-8478</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <img data-w="1800" src="https://www.woolardattman.com/Alpha%20Bank%20-%20Marietta,%20GA.jpg" alt="Alpha Bank building in Marietta at dusk">
+  <div class="wrap">
+    <p class="eyebrow">Commercial general contractor, Marietta</p>
+    <h1>An owner on every job.</h1>
+    <p class="lead">Building since 1992, from two week remodels to year long fabrication facilities. One of our owners is personally involved from estimate to close-out.</p>
+    <div class="actions">
+      <a class="btn btn-or" href="#work">See our work</a>
+      <a class="btn btn-ghost" href="#contact">Talk to us</a>
+    </div>
+  </div>
+</section>
+
+<div class="facts">
+  <div class="wrap">
+    <div><b>1992</b><span>Founded in Marietta</span></div>
+    <div><b>12</b><span>States where we are licensed</span></div>
+    <div><b>75+</b><span>Years of experience on the management team</span></div>
+  </div>
+</div>
+
+<section class="pad">
+  <div class="wrap">
+    <h2>What we build</h2>
+    <p class="intro">We concentrate on projects in our areas of expertise and keep the company lean and responsive.</p>
+    <div class="sectors">
+      <div>Retail</div><div>Banking</div><div>Automotive service</div>
+      <div>Restaurant</div><div>Office and warehouse</div><div>Medical</div>
+    </div>
+  </div>
+</section>
+
+<section class="pad work" id="work">
+  <div class="wrap">
+    <h2>Selected work</h2>
+    <p class="intro">A few of the buildings we have delivered.</p>
+    <div class="gallery">
+      <figure><img data-w="800" src="https://www.woolardattman.com/AUTOZONE%20-%20BRASELTON,%20GA.jpg" alt="AutoZone store in Braselton"><figcaption>AutoZone, Braselton, GA</figcaption></figure>
+      <figure><img data-w="800" src="https://www.woolardattman.com/sitephotos_07-30-20/IMG_8959%20SunTrust%20-%20Smyrna,%20GA%202.jpg" alt="SunTrust branch in Smyrna"><figcaption>SunTrust, Smyrna, GA</figcaption></figure>
+      <figure><img data-w="800" src="https://www.woolardattman.com/sitephotos_07-30-20/IMG_0941%20ExtraSpaceStorage_Columbus,%20GA.jpg" alt="Extra Space Storage in Columbus"><figcaption>Extra Space Storage, Columbus, GA</figcaption></figure>
+      <figure><img data-w="800" src="https://www.woolardattman.com/SAMUEL%20BRALEY%20ADMIN%20BLDG-%20DALLAS,%20GA.jpg" alt="Samuel Braley administration building in Dallas, Georgia"><figcaption>Samuel Braley Admin Building, Dallas, GA</figcaption></figure>
+      <figure><img data-w="800" src="https://www.woolardattman.com/PHI%20GAMMA%20DELTA%20FRATERNITY,%20ATHENS,%20GA.jpg" alt="Phi Gamma Delta fraternity house in Athens"><figcaption>Phi Gamma Delta, Athens, GA</figcaption></figure>
+      <figure><img data-w="800" src="https://www.woolardattman.com/NEWNAN.jpg" alt="Commercial building in Newnan"><figcaption>Newnan, GA</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="pad" id="how">
+  <div class="wrap">
+    <h2>How we work</h2>
+    <p class="intro">We earn repeat business by meeting our clients' building needs.</p>
+    <div class="how">
+      <div><h3>No middle layer</h3><p>An owner is involved in estimating, subcontractor and supplier solicitation, project management and close-out.</p></div>
+      <div><h3>Veteran superintendents</h3><p>Our seasoned superintendents organize the work, set the pace and enforce plans and specifications.</p></div>
+      <div><h3>Safety as culture</h3><p>We care about your employees' safety as much as our own, well beyond a written compliance plan.</p></div>
+      <div><h3>Green building</h3><p>We are well versed in today's green building practices, including LEED certified work.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="pad now" id="now">
+  <div class="wrap">
+    <h2>Current projects</h2>
+    <p class="intro">AutoZone stores under way across the Southeast.</p>
+    <ul>
+      <li><b>Bethlehem, GA</b><span>AutoZone</span></li>
+      <li><b>Loganville, GA</b><span>AutoZone</span></li>
+      <li><b>Stockbridge, GA</b><span>AutoZone</span></li>
+      <li><b>Hoschton, GA</b><span>AutoZone</span></li>
+      <li><b>Lancaster, KY</b><span>AutoZone</span></li>
+      <li><b>Lincoln, AL</b><span>AutoZone</span></li>
+      <li><b>Collierville, TN</b><span>AutoZone</span></li>
+      <li><b>Licensed in</b><span>AL, FL, GA, KY, OH, OK, PA, TN, SC, NC, VA, WV</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="pad" id="contact">
+  <div class="wrap">
+    <h2>Talk to the people who build it</h2>
+    <p class="intro">Owners, developers, subcontractors and suppliers: reach the right person directly.</p>
+    <div class="team">
+      <div class="person"><h3>Loris Woolard</h3><p>President</p><a href="mailto:loris@woolardattman.com">loris@woolardattman.com</a></div>
+      <div class="person"><h3>Scott Maness</h3><p>Vice President and Senior Project Manager</p><a href="mailto:scott@woolardattman.com">scott@woolardattman.com</a></div>
+      <div class="person"><h3>Nick Fisher</h3><p>Project Manager</p><a href="mailto:nick@woolardattman.com">nick@woolardattman.com</a></div>
+      <div class="person"><h3>Marion Favor</h3><p>Office Manager and Bid Coordinator</p><a href="mailto:marion@woolardattman.com">marion@woolardattman.com</a></div>
+    </div>
+    <div class="office">
+      <div><b>Office</b><br>1420 White Circle NW, Suite 101<br>Marietta, GA 30060</div>
+      <div><b>Phone</b><br><a href="tel:+17705148478">770-514-8478</a></div>
+      <a class="btn btn-or" href="mailto:loris@woolardattman.com?subject=Project%20inquiry">Start a project</a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap">Woolard Attman Construction, Inc. Marietta, Georgia</div></footer>
+
+<div class="callbar"><a class="btn btn-or" href="tel:+17705148478">Call now</a></div>
+</body>
+</html>
